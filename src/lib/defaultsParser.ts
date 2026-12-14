@@ -70,7 +70,7 @@ export function parseDefaultSegments(fileContent: string): Segment[] {
 
       try {
         // Convert TypeScript object notation to JSON
-        let jsonStr = segmentStr
+        const jsonStr = segmentStr
           // Remove trailing commas
           .replace(/,(\s*[}\]])/g, '$1')
           // Add quotes to unquoted keys

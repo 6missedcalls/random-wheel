@@ -71,7 +71,7 @@ export function getSegmentFromCoordinates(
 
   // Calculate angle from center to click point
   // atan2 returns angle in radians from -PI to PI, where 0 is right (3 o'clock)
-  let angleRad = Math.atan2(dy, dx);
+  const angleRad = Math.atan2(dy, dx);
   let angleDeg = (angleRad * 180) / Math.PI;
 
   // Normalize to 0-360 range
