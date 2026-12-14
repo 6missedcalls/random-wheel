@@ -64,5 +64,10 @@
     "typescript": "^5.4.2",
     "vite": "^7.3.1",
     "vite-plugin-pwa": "^1.2.0"
+  },
+  "overrides": {
+    "spin-wheel": {
+      "canvas": "3.2.5"
+    }
   }
 }
